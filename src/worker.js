@@ -3,15 +3,15 @@
 // requires one canonical https address). Everything else is served from the repo.
 const CANONICAL_HOST = 'folkloresocietywa.org';
 
-// Old program pages that now live on /programs. These answer with a real 301
-// instead of a stub page that redirects in the browser.
+// Moved pages. These answer with a real 301 instead of a stub page that
+// redirects in the browser. /shelf-life/ is a live program page; bare and
+// .html URLs canonicalize to that directory.
 const MOVED_PAGES = {
   '/round-table': '/programs#round-table',
   '/round-table/': '/programs#round-table',
   '/round-table.html': '/programs#round-table',
-  '/shelf-life': '/programs',
-  '/shelf-life/': '/programs',
-  '/shelf-life.html': '/programs',
+  '/shelf-life': '/shelf-life/',
+  '/shelf-life.html': '/shelf-life/',
 };
 
 export default {

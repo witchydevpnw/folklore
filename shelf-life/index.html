@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M3GV1XRQEV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M3GV1XRQEV');
+  </script>
+  <script src="/analytics-events.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shelf Life · Folklore Society</title>
+  <meta name="description" content="Shelf Life is Folklore Society's program for buying books from local indie bookstores or local authors and placing them in free libraries around the Tri-Cities, starting at Tri-Cities Cancer Center." />
+  <meta property="og:title" content="Shelf Life · Folklore Society" />
+  <meta property="og:description" content="Folklore Society's program for buying books from local indie bookstores or local authors and placing them in free libraries around the Tri-Cities, starting at Tri-Cities Cancer Center." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://folkloresocietywa.org/shelf-life/" />
+  <link rel="canonical" href="https://folkloresocietywa.org/shelf-life/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="preload" href="/fonts/takemetotuscany-regular-webfont.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/takemetotuscany-weight1-webfont.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" /></noscript>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    @font-face {
+      font-family: 'Take Me To Tuscany';
+      src: url('/fonts/takemetotuscany-regular-webfont.woff2') format('woff2'),
+           url('/fonts/takemetotuscany-regular-webfont.woff') format('woff');
+      font-weight: 400; font-style: normal; font-display: swap;
+    }
+    @font-face {
+      font-family: 'Take Me To Tuscany';
+      src: url('/fonts/takemetotuscany-weight1-webfont.woff2') format('woff2'),
+           url('/fonts/takemetotuscany-weight1-webfont.woff') format('woff');
+      font-weight: 700; font-style: normal; font-display: swap;
+    }
+    :root {
+      --ink:       #2a1f3d;
+      --ink-soft:  #5a4f6e;
+      --ink-mute:  #6d637e;
+      --cream:     #faf8f5;
+      --warm:      #ede8f0;
+      --copper:    #c17b4a;
+      --copper-dk: #965c32;
+      --copper-lt: #f5ebe0;
+      --rule:      rgba(42,31,61,0.12);
+      --serif:     'Cormorant Garamond', Georgia, serif;
+      --sans:      'Jost', system-ui, sans-serif;
+      --script:    'Take Me To Tuscany', 'Cormorant Garamond', cursive;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); font-weight: 400; background: var(--cream); color: var(--ink); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+
+    nav { position: sticky; top: 0; z-index: 100; background: var(--cream); border-bottom: 1px solid var(--rule); display: flex; align-items: center; justify-content: space-between; padding: 0 2.5rem; height: 64px; }
+    .nav-logo { font-family: var(--script); font-size: 34px; font-weight: 400; color: var(--ink); line-height: 1; padding: 4px 0 0; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links a.active { color: var(--copper); }
+    .nav-right { display: flex; align-items: center; gap: 1.25rem; }
+    .nav-social { display: flex; gap: 0.75rem; align-items: center; }
+    .nav-social a { color: var(--ink-mute); display: flex; align-items: center; transition: color 0.18s; }
+    .nav-social a:hover { color: var(--copper); }
+    .nav-cta { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; padding: 8px 18px; border: 1px solid var(--ink); border-radius: 2px; transition: background 0.18s, color 0.18s; }
+    .nav-cta:hover { background: var(--ink); color: var(--cream); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
+    .nav-hamburger span { display: block; width: 22px; height: 1.5px; background: var(--ink); transition: all 0.25s; }
+    .nav-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4.5px, 4.5px); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(4.5px, -4.5px); }
+    .mobile-menu { display: none; position: fixed; top: 64px; left: 0; right: 0; background: var(--cream); border-bottom: 1px solid var(--rule); padding: 1.5rem 2rem 2rem; z-index: 99; flex-direction: column; gap: 1.25rem; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); border-bottom: 0.5px solid var(--rule); padding-bottom: 1.25rem; }
+    .mobile-menu a:last-child { border-bottom: none; padding-bottom: 0; }
+    .mobile-menu a:hover { color: var(--copper); }
+
+    .btn { display: inline-block; font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 24px; border-radius: 2px; border: 1px solid var(--ink); transition: background 0.18s, color 0.18s; cursor: pointer; }
+    .btn:hover { background: var(--ink); color: var(--cream); }
+    .btn-copper { background: var(--copper); color: #fff; border-color: var(--copper); }
+    .btn-copper:hover { background: var(--copper-dk); border-color: var(--copper-dk); }
+    section { border-bottom: 1px solid var(--rule); }
+    .section-inner { max-width: 1100px; margin: 0 auto; padding: 4rem 2.5rem; }
+    .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    .page-header { max-width: 1100px; margin: 0 auto; padding: 5rem 2.5rem 2rem; }
+    .page-eyebrow { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--copper); margin-bottom: 1.25rem; }
+    .page-title { font-family: var(--script); font-size: clamp(48px, 7vw, 92px); font-weight: 400; line-height: 1.1; margin-bottom: 1.5rem; }
+    .page-intro { font-size: 17px; color: var(--ink-soft); max-width: 640px; line-height: 1.75; }
+
+    .shelf-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 300px); gap: 3.5rem; align-items: start; }
+    .shelf-copy h2, .give-block h2 { font-family: var(--serif); font-size: clamp(26px, 3.4vw, 36px); font-weight: 500; line-height: 1.15; margin: 0 0 1rem; color: var(--ink); }
+    .shelf-copy h2 + p, .give-block h2 + p { margin-bottom: 1.25rem; }
+    .shelf-copy h2:not(:first-child), .give-block h2:not(:first-child) { margin-top: 2.5rem; }
+    .shelf-copy p, .give-block p { font-size: 16px; color: var(--ink-soft); line-height: 1.8; max-width: 700px; margin-bottom: 1rem; }
+    .shelf-copy p:last-child, .give-block p:last-child { margin-bottom: 0; }
+    .shelf-copy a, .give-block a:not(.btn) { color: var(--copper); border-bottom: 1px solid currentColor; }
+    .program-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+
+    /* Reusable 9:16 Shorts embed. Swap the placeholder for a youtube-nocookie iframe. */
+    .video-short { margin: 0; width: 100%; max-width: 300px; justify-self: end; }
+    .video-short-frame { position: relative; width: 100%; aspect-ratio: 9 / 16; background: var(--ink); border-radius: 12px; overflow: hidden; }
+    .video-short-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .video-short-placeholder { display: flex; align-items: center; justify-content: center; padding: 1.5rem; text-align: center; background: linear-gradient(180deg, #3a2d52 0%, var(--ink) 100%); }
+    .video-short-placeholder p { font-size: 14px; line-height: 1.7; color: var(--cream); max-width: 18em; }
+    .video-short figcaption { font-size: 13px; color: var(--ink-mute); line-height: 1.6; margin-top: 0.85rem; }
+
+    footer { background: var(--cream); border-top: 1px solid var(--rule); padding: 2rem 2.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-logo { font-family: var(--script); font-size: 28px; font-weight: 400; color: var(--ink); line-height: 1; }
+    .footer-links { display: flex; gap: 1.5rem; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-mute); list-style: none; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--ink); }
+    .footer-social { display: flex; gap: 1rem; align-items: center; }
+    .footer-social a { color: var(--ink-mute); display: flex; align-items: center; transition: color 0.18s; }
+    .footer-social a:hover { color: var(--copper); }
+    .footer-legal { width: 100%; font-size: 11px; color: var(--ink-mute); border-top: 0.5px solid var(--rule); padding-top: 1rem; margin-top: 0.25rem; }
+    .footer-legal a { border-bottom: 1px solid currentColor; }
+
+    @media (max-width: 900px) {
+      .nav-links, .nav-social { display: none; }
+      .nav-hamburger { display: flex; }
+      .shelf-layout { grid-template-columns: 1fr; gap: 2.25rem; }
+      .video-short { max-width: 280px; justify-self: start; }
+    }
+    @media (max-width: 768px) {
+      nav { padding: 0 1.25rem; }
+      .page-header { padding: 3rem 1.25rem 1.5rem; }
+      .section-inner { padding: 3rem 1.25rem; }
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+  <link rel="stylesheet" href="/transitions.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo">Folklore Society</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/programs" class="active">Programs</a></li>
+      <li><a href="/events/">Events</a></li>
+      <li><a href="/updates/">Updates</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-social">
+        <a href="https://instagram.com/folkloresocietywa" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://facebook.com/folkloresocietywa" aria-label="Facebook" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+    <a class="nav-cta" href="/support">Give</a>
+    <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/">Home</a>
+    <a href="/programs">Programs</a>
+    <a href="/events/">Events</a>
+    <a href="/updates/">Updates</a>
+    <a href="/about/">About</a>
+    <a href="/support">Support</a>
+  </div>
+
+  <main>
+
+  <header class="page-header">
+    <p class="page-eyebrow">A Folklore program</p>
+    <h1 class="page-title">Shelf Life</h1>
+    <p class="page-intro">Shelf Life is our program for buying books from local indie bookstores or directly from local authors, then placing those copies in free libraries around the Tri-Cities. We're fundraising for it now.</p>
+  </header>
+
+  <section>
+    <div class="section-inner shelf-layout fade-up">
+      <div class="shelf-copy">
+        <h2>The library at Tri-Cities Cancer Center</h2>
+        <p>Tri-Cities Cancer Center is the first free library we're curating. We'll keep that shelf stocked so anyone who comes through the Center can leave with a book, and as the program grows, we can take on more libraries the same way.</p>
+
+        <h2>Write to Beth</h2>
+        <p>Beth owns this project, so you're welcome to write to her directly at <a href="mailto:beth@folkloresocietywa.org">beth@folkloresocietywa.org</a>. She can tell you more about the library at the Center, or about getting a book onto a Shelf Life shelf.</p>
+      </div>
+
+      <figure class="video-short">
+        <!-- When a YouTube Short of Beth's Dec 1 Shelf Life video is ready,
+             replace the placeholder div with a lazy-loaded youtube-nocookie iframe:
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+          title="Beth talks about Shelf Life and the free library at Tri-Cities Cancer Center"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        -->
+        <div class="video-short-frame video-short-placeholder" role="img" aria-label="Placeholder for Beth's Shelf Life video. A YouTube version is needed before the video can be embedded.">
+          <p>Beth's Shelf Life video will play here once we have a YouTube copy to embed.</p>
+        </div>
+        <figcaption>Beth talks about Shelf Life and the free library at Tri-Cities Cancer Center.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-inner give-block fade-up">
+      <h2>Help us buy the next books</h2>
+      <p>Gifts given through our website go to Folklore's general fund, and that's how we're funding Shelf Life right now.</p>
+      <div class="program-actions">
+        <a href="/support" class="btn btn-copper">Donate on our website</a>
+      </div>
+
+      <h2>Bring a book on December 5</h2>
+      <p>We'll also be collecting new and like-new books at <a href="/events/#booked-for-the-holidays">Booked for the Holidays</a>, from 11 in the morning until 4 in the afternoon on December 5, at BAGG Books in downtown Kennewick. BAGG Books and Obsidian Book Collective are hosting the market, and we'll be there with a box for titles you'd like to see in a free library.</p>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <a href="/" class="footer-logo">Folklore Society</a>
+    <ul class="footer-links">
+      <li><a href="/#what-we-do">Our work</a></li>
+      <li><a href="/events/">Events</a></li>
+      <li><a href="/programs">Programs</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/support">Support</a></li>
+      <li><a href="/general-fund">General Fund</a></li>
+      <li><a href="/financials/">Financials</a></li>
+      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="mailto:hello@folkloresocietywa.org">Contact</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="https://instagram.com/folkloresocietywa" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://facebook.com/folkloresocietywa" aria-label="Facebook" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+    </div>
+    <p class="footer-legal" style="font-family:var(--serif,Georgia,serif);font-style:italic;margin-bottom:0.4rem;">For the reading life, Folklore Society.</p>
+    <p class="footer-legal">&copy; 2026 Folklore Society &middot; A Washington 501(c)(3) nonprofit &middot; EIN 42-1823147</p>
+    <p class="footer-legal footer-contact" style="border-top:none;padding-top:0;margin-top:0;">5405 Warbler Ln, West Richland, WA 99353 &middot; <a href="mailto:hello@folkloresocietywa.org">hello@folkloresocietywa.org</a></p>
+  </footer>
+
+  <script>
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+
+    const burger = document.querySelector('.nav-hamburger');
+    const menu = document.getElementById('mobileMenu');
+    burger.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open);
+    });
+    menu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        menu.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
+      });
+    });
+  </script>
+</body>
+</html>

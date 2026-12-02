@@ -112,6 +112,7 @@
     .work-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; max-width: 52rem; margin: 0 auto; }
     .work-card { background: var(--warm); border: 1px solid var(--rule); border-radius: 8px; padding: 1.75rem; font-size: 16px; color: var(--ink-soft); line-height: 1.75; position: relative; padding-top: 3rem; }
     .work-card::before { content: '\2726'; position: absolute; top: 1.25rem; left: 1.75rem; color: var(--copper); opacity: 0.7; font-size: 14px; line-height: 1; }
+    .work-card a { color: var(--copper); border-bottom: 1px solid currentColor; }
     @media (max-width: 700px) { .work-list { grid-template-columns: 1fr; } }
     .mission-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
     .mission-quote { font-family: var(--serif); font-size: clamp(24px, 3vw, 38px); font-weight: 400; font-style: italic; line-height: 1.3; color: var(--ink); }
@@ -131,6 +132,7 @@
     .support-cta { max-width: 640px; margin: 0 auto; text-align: center; }
     .support-cta-heading { font-family: var(--serif); font-size: clamp(28px, 3.5vw, 40px); font-weight: 500; color: var(--ink); margin-bottom: 1.25rem; }
     .support-cta-body { font-size: 16px; color: var(--ink-soft); line-height: 1.8; margin-bottom: 2.25rem; }
+    .support-cta-body a { color: var(--copper); border-bottom: 1px solid currentColor; }
     .support-cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
     .latest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
     .latest-card { background: var(--warm); border: 1px solid var(--rule); border-radius: 8px; padding: 1.75rem; display: flex; flex-direction: column; }
@@ -247,7 +249,7 @@
         <li class="work-card">We buy books for events and book clubs from local bookstores or directly from local authors.</li>
         <li class="work-card">We invite local authors to join our events first, before we reach out to national ones.</li>
         <li class="work-card">Our Author Fund covers table fees and other event costs for authors, so they spend less out of pocket to be here.</li>
-        <li class="work-card">We buy new books from local bookstores for free little libraries, so everyone in the Tri-Cities has access to brand-new books, even if they can't afford to buy them.</li>
+        <li class="work-card">Through <a href="/shelf-life/">Shelf Life</a>, we buy new books from local bookstores or local authors for free libraries, starting with the one at Tri-Cities Cancer Center.</li>
       </ul>
     </div>
   </section>
@@ -257,7 +259,7 @@
       <p class="section-label">Our next event<span class="section-star" aria-hidden="true">&#10022;</span></p>
       <div class="support-cta fade-up">
         <h2 class="support-cta-heading">Booked for the Holidays</h2>
-        <p class="support-cta-body">Our next event is December 5 at Booked for the Holidays, the wandering winter book market in downtown Kennewick. We'll be collecting donations, plus new and like-new books for our new free library project, which we'll announce later this week.</p>
+        <p class="support-cta-body">On December 5, we'll be at Booked for the Holidays, the wandering winter book market hosted by BAGG Books and Obsidian Book Collective in downtown Kennewick. We'll be collecting donations, plus new and like-new books for <a href="/shelf-life/">Shelf Life</a>, our program for stocking free libraries, starting with the one at Tri-Cities Cancer Center.</p>
         <p class="support-cta-body">Sagebrush and Spines is our inaugural book fair. Join us on Saturday, May 15, 2027, in Kennewick. It's free to the public.</p>
         <div class="support-cta-actions">
           <a href="https://bookedfortheholidaystc.com/" class="btn btn-copper" target="_blank" rel="noopener">Market details</a>
