@@ -172,8 +172,9 @@
     .prose-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.75rem; }
   </style>
   <link rel="stylesheet" href="/transitions.css" />
+  <link rel="stylesheet" href="/night-sky-pages.css" />
 </head>
-<body>
+<body class="rf-page">
 
   <nav>
     <a href="/" class="nav-logo">Folklore Society</a>
@@ -212,7 +213,7 @@
 
   <main>
 
-  <header class="page-header">
+  <header class="page-header" data-night-sky>
     <p class="page-eyebrow">Privacy policy</p>
     <h1 class="page-title">Privacy</h1>
     <p class="page-intro">This page explains, in plain language, what information Folklore Society collects through this website, how we use it, and how to reach us about it. This policy is effective November 24, 2026.</p>
@@ -329,5 +330,6 @@
     }));
 
   </script>
+  <script src="/night-sky.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,147 @@
+/*
+ * night-sky-pages.css — Night Sky for the inner pages (phase 2).
+ * Linked after each page's inline <style> and transitions.css, so equal-specificity rules win by order.
+ * Everything is scoped to body.rf-page. The homepage uses refresh-night-sky.css; the three themed
+ * event pages (Bookstore Romance Day, Freedom to Read, Midnight Margaritas) do not load this file.
+ * Decoration is background images and pseudo-elements only, so no copy or document structure changes.
+ */
+:root {
+  --sky-top: #0f2650;
+  --sky-plum: #4a2957;
+  --sky-deep: #2a1f3d;
+  --glow: #e3a273;
+  --gold: rgba(227,162,115,.55);
+  --copper-text: #8a5230;   /* 5.2:1 on lavender #ede8f0, 6:1 on cream. The old #c17b4a was 3.2:1 */
+}
+[hidden] { display: none !important; }
+
+/* ---------- Contrast: copper text on light backgrounds ---------- */
+.rf-page .nav-links a.active, .rf-page .nav-links a[aria-current="page"],
+.rf-page .mobile-menu a.active, .rf-page .mobile-menu a[aria-current="page"] { color: var(--copper-text); }
+.rf-page .program-name, .rf-page .event-card-date, .rf-page .update time, .rf-page .give-card-eyebrow,
+.rf-page .eyebrow, .rf-page .page-eyebrow { color: var(--copper-text); }
+.rf-page main p a:not(.btn), .rf-page main li a:not(.btn), .rf-page .program-detail a,
+.rf-page .event-card-desc a, .rf-page .shelf-copy a, .rf-page .give-block a:not(.btn),
+.rf-page .give-cta-secondary a { color: var(--copper-text); }
+.rf-page .jump-nav a:hover { color: var(--copper-text); border-color: var(--copper-text); }
+.rf-page .event-card.is-past .event-card-date { color: var(--ink-soft); }
+
+/* ---------- Dusk page header ---------- */
+.rf-page .page-header {
+  position: relative; overflow: hidden; isolation: isolate; max-width: none; margin: 0; color: var(--cream);
+  padding: 4.75rem max(2.5rem, calc((100% - 1100px) / 2 + 2.5rem)) 7rem;
+  border-bottom: 0;
+  background:
+    url('/images/refresh/burst.svg') -46px -46px / 150px no-repeat,
+    url('/images/refresh/moon.svg') right clamp(1rem, calc((100% - 1100px) / 4), 6rem) top 1.4rem / clamp(46px, 5vw, 84px) no-repeat,
+    url('/images/refresh/sparkle.svg') 64% 26% / 16px no-repeat,
+    url('/images/refresh/sparkle.svg') 82% 62% / 12px no-repeat,
+    url('/images/refresh/sparkle.svg') 7% 70% / 14px no-repeat,
+    radial-gradient(ellipse 60% 55% at 88% 92%, rgba(151,111,134,.38), transparent 70%),
+    radial-gradient(ellipse 50% 60% at 8% 100%, rgba(80,52,106,.5), transparent 72%),
+    linear-gradient(180deg, var(--sky-top) 0%, #1f3868 30%, #3b3a73 58%, var(--sky-plum) 80%, var(--sky-deep) calc(100% - 64px), var(--cream) 100%);
+}
+.rf-page .page-header::before { /* grain */
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .45; mix-blend-mode: soft-light;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='400' preserveAspectRatio='none'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='4' seed='6' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.15'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>") 0 0 / 100% 100% no-repeat;
+}
+.rf-page .page-header::after { content: none !important; }
+.rf-page .page-header .page-eyebrow, .rf-page .page-header .eyebrow { color: var(--glow); letter-spacing: .2em; }
+.rf-page .page-header .page-title, .rf-page .page-header h1 { color: var(--cream); text-shadow: 0 2px 28px rgba(15,38,80,.55); }
+.rf-page .page-header .page-intro { color: rgba(250,248,245,.93); }
+.rf-page .page-header a:not(.btn) { color: #f3c9a4; }
+.rf-page .page-header .btn { color: var(--cream); border-color: rgba(250,248,245,.7); }
+.rf-page .page-header .btn:hover { background: var(--cream); color: var(--ink); }
+.rf-page .page-header .btn-copper { background: var(--glow); border-color: var(--glow); color: var(--ink); font-weight: 500; }
+.rf-page .page-header .btn-copper:hover { background: #f0b78a; border-color: #f0b78a; color: var(--ink); }
+.rf-page .page-header .jump-nav a { background: rgba(250,248,245,.08); color: var(--cream); border-color: rgba(250,248,245,.55); }
+.rf-page .page-header .jump-nav a:hover { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+.rf-page .page-header .night-sky-canvas { z-index: 0; }
+
+/* ---------- Section labels: sparkle, label, copper line that fades out ---------- */
+.rf-page .section-label { gap: .9rem; letter-spacing: .18em; color: var(--ink-soft); }
+.rf-page .section-label::before { content: '\2726'; content: '\2726' / ''; color: var(--copper-text); font-size: 14px; letter-spacing: 0; line-height: 1; }
+.rf-page .section-label::after { background: linear-gradient(90deg, rgba(138,82,48,.55), rgba(138,82,48,0)); }
+.rf-page .program-name::before { content: '\2726 '; content: '\2726 ' / ''; }
+
+/* ---------- Framed cards (same recipe as the homepage cards) ---------- */
+.rf-page .give-card, .rf-page .covers-card, .rf-page .ways-help-item, .rf-page .events-note-inner, .rf-page .pillar {
+  position: relative; border-radius: 2px; border: 1px solid rgba(150,92,50,.38);
+  background: linear-gradient(180deg, #f1ebf5 0%, #f8f5f7 55%, var(--cream) 100%);
+  box-shadow: inset 0 0 0 5px var(--cream), inset 0 0 0 6px rgba(150,92,50,.2);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.rf-page .give-card { padding: 2.75rem 2.5rem; }
+.rf-page .covers-card { padding: 2.1rem 1.9rem 1.9rem; }
+.rf-page .ways-help-item { padding: 2.25rem 2rem; }
+.rf-page .events-note-inner { padding: 2.75rem 2.5rem; }
+.rf-page .pillar { padding: 2.25rem 2rem; }
+.rf-page .give-card::before, .rf-page .covers-card::before, .rf-page .ways-help-item::before, .rf-page .pillar::before {
+  content: ''; position: absolute; top: 1.15rem; right: 1.3rem; width: 14px; aspect-ratio: 1; background: url('/images/refresh/sparkle.svg') center/contain no-repeat; opacity: .85;
+}
+.rf-page .give-card:hover, .rf-page .covers-card:hover, .rf-page .ways-help-item:hover, .rf-page .pillar:hover {
+  transform: translateY(-3px); border-color: rgba(150,92,50,.55);
+  box-shadow: inset 0 0 0 5px var(--cream), inset 0 0 0 6px rgba(150,92,50,.3), 0 18px 32px -20px rgba(42,31,61,.45);
+}
+.rf-page .pillars-grid { gap: 1.5rem; }
+.rf-page .ways-help-heading { color: var(--ink); }
+.rf-page .ways-help-intro, .rf-page .ways-help-item p, .rf-page .give-card p, .rf-page .covers-card p, .rf-page .pillar p { color: #4a4060; }
+
+/* event cards (flyer on top): a copper frame laid just inside the edge */
+.rf-page .event-card { border-radius: 2px; border-color: rgba(150,92,50,.4); background: var(--cream); }
+.rf-page .event-card::after { content: ''; position: absolute; inset: 6px; border: 1px solid rgba(150,92,50,.28); pointer-events: none; z-index: 2; }
+.rf-page .event-card { position: relative; }
+.rf-page .event-card.is-featured { border-color: rgba(150,92,50,.65); box-shadow: 0 0 0 1px rgba(227,162,115,.35), 0 18px 40px -14px rgba(42,31,61,.3); }
+.rf-page .event-card-badge { border-radius: 2px; background: #f5ebe0; color: var(--ink); border-color: rgba(150,92,50,.4); }
+.rf-page .event-card-more a, .rf-page .events-role p a { color: var(--copper-text); }
+
+/* about: pillars, details, directors */
+.rf-page .director-video { border-radius: 2px; box-shadow: 0 0 0 1px rgba(150,92,50,.55), 0 0 0 6px var(--cream), 0 0 0 7px rgba(150,92,50,.3), 0 18px 30px -18px rgba(42,31,61,.5); }
+.rf-page .pillar p a, .rf-page .details-intro a, .rf-page .details-list a { color: var(--copper-text); }
+
+/* sagebrush facts, updates, shelf life video */
+.rf-page .event-facts { position: relative; padding: 2.25rem 2.25rem; max-width: 800px; border: 1px solid rgba(150,92,50,.38); border-radius: 2px; background: linear-gradient(180deg, #f1ebf5, var(--cream)); box-shadow: inset 0 0 0 5px var(--cream), inset 0 0 0 6px rgba(150,92,50,.2); }
+.rf-page .update img { border-radius: 2px; border-color: rgba(150,92,50,.45); box-shadow: 0 0 0 5px var(--cream), 0 0 0 6px rgba(150,92,50,.3); }
+.rf-page .update-photos img { box-shadow: none; }
+.rf-page .update { border-bottom-color: transparent; background: linear-gradient(90deg, transparent, rgba(138,82,48,.35) 22%, rgba(138,82,48,.35) 78%, transparent) bottom / 100% 1px no-repeat; }
+.rf-page .update:last-child { background: none; }
+.rf-page .update a.more, .rf-page .update p a { color: var(--copper-text); }
+.rf-page .video-short-frame { border-radius: 2px; box-shadow: 0 0 0 1px rgba(150,92,50,.55), 0 0 0 6px var(--cream), 0 0 0 7px rgba(150,92,50,.3), 0 18px 30px -18px rgba(42,31,61,.5); }
+
+/* endpapers status band: dusk gradient instead of flat ink */
+.rf-page .cycle-banner { background: linear-gradient(90deg, #1f2a55 0%, var(--sky-deep) 45%, var(--sky-plum) 100%); }
+.rf-page .cycle-banner-label { color: var(--glow); }
+
+/* general fund call to action: a dusk band, like the homepage support band */
+.rf-page .give-cta.alt {
+  position: relative; overflow: hidden; color: var(--cream);
+  background:
+    url('/images/refresh/moon.svg') 12% 38% / 54px no-repeat,
+    url('/images/refresh/burst.svg') calc(100% + 36px) 72% / 170px no-repeat,
+    url('/images/refresh/sparkle.svg') 78% 30% / 14px no-repeat,
+    url('/images/refresh/sparkle.svg') 22% 74% / 12px no-repeat,
+    radial-gradient(ellipse 55% 60% at 50% 55%, rgba(80,52,106,.65), transparent 72%),
+    linear-gradient(180deg, var(--cream) 0, #1f2a55 64px, var(--sky-deep) 52%, var(--sky-deep) calc(100% - 64px), var(--cream) 100%);
+}
+.rf-page .give-cta h2 { color: var(--cream); }
+.rf-page .give-cta p { color: rgba(250,248,245,.93); }
+.rf-page .give-cta .btn-copper { background: var(--glow); border-color: var(--glow); color: var(--ink); font-weight: 500; }
+.rf-page .give-cta .btn-copper:hover { background: #f0b78a; border-color: #f0b78a; color: var(--ink); }
+.rf-page .give-cta .give-cta-secondary, .rf-page .give-cta .give-cta-secondary a { color: #f3c9a4; }
+.rf-page .give-cta .give-cta-secondary a:hover { color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rf-page .give-card, .rf-page .covers-card, .rf-page .ways-help-item, .rf-page .pillar { transition: none; }
+  .rf-page .give-card:hover, .rf-page .covers-card:hover, .rf-page .ways-help-item:hover, .rf-page .pillar:hover { transform: none; }
+}
+@media (max-width: 768px) {
+  .rf-page .page-header { padding: 3.5rem 1.25rem 6rem; background-position: -34px -34px, right .9rem top .9rem, 64% 26%, 82% 62%, 7% 70%, 0 0, 0 0, 0 0;
+    background-size: 90px auto, 46px auto, 16px auto, 12px auto, 14px auto, auto, auto, auto; }
+  .rf-page .give-card { padding: 2.25rem 1.75rem; }
+  .rf-page .ways-help-item, .rf-page .pillar { padding: 2rem 1.5rem; }
+  .rf-page .event-facts { padding: 1.75rem 1.5rem; }
+  .rf-page .give-cta.alt { background-position: 88% 8%, calc(100% + 60px) 96%, 78% 30%, 22% 74%, 0 0, 0 0; }
+}
+
+/* Near-threshold muted caption: nudge darker so it clears 4.5:1 */
+.rf-page .video-short figcaption { color: #4a4057; }

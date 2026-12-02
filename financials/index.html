@@ -185,8 +185,9 @@
     .prose a { color: var(--copper-dk); border-bottom: 1px solid currentColor; }
   </style>
   <link rel="stylesheet" href="/transitions.css" />
+  <link rel="stylesheet" href="/night-sky-pages.css" />
 </head>
-<body>
+<body class="rf-page">
 
   <nav>
     <a href="/" class="nav-logo">Folklore Society</a>
@@ -225,7 +226,7 @@
 
   <main>
 
-  <header class="page-header">
+  <header class="page-header" data-night-sky>
     <p class="page-eyebrow">Year to date</p>
     <h1 class="page-title">Financials</h1>
     <p class="page-intro">2026 is Folklore Society's first year. Here's a plain look at what came in and went out so far this year. A full annual report will follow once the year closes.</p>
@@ -338,5 +339,6 @@
 
 
   </script>
+  <script src="/night-sky.js" defer></script>
 </body>
 </html>

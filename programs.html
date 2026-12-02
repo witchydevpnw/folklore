@@ -143,8 +143,9 @@
     }
   </style>
   <link rel="stylesheet" href="/transitions.css" />
+  <link rel="stylesheet" href="/night-sky-pages.css" />
 </head>
-<body>
+<body class="rf-page">
 
   <nav>
     <a href="/" class="nav-logo">Folklore Society</a>
@@ -184,7 +185,7 @@
   <main>
 
   <!-- Page Header -->
-  <header class="page-header">
+  <header class="page-header" data-night-sky>
     <p class="page-eyebrow">What we do</p>
     <h1 class="page-title">Programs</h1>
     <p class="page-intro">Every program here backs a different corner of the Tri-Cities reading life. Below you'll find what each one does and how you can join in.</p>
@@ -316,5 +317,6 @@
       menu.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
     }));
   </script>
+  <script src="/night-sky.js" defer></script>
 </body>
 </html>
