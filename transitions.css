@@ -147,13 +147,13 @@ section:not(.dark):not(.join-section):not(.event-hero):not(.event-details):not(.
 }
 .ways-help .btn:hover { background: var(--ink); color: var(--cream); }
 .ways-help .btn-copper {
-  background: var(--copper);
+  background: var(--copper-btn, var(--copper));
   color: #fff;
-  border-color: var(--copper);
+  border-color: var(--copper-btn, var(--copper));
 }
 .ways-help .btn-copper:hover {
-  background: color-mix(in srgb, var(--copper) 82%, #000);
-  border-color: color-mix(in srgb, var(--copper) 82%, #000);
+  background: var(--copper-btn-hover, color-mix(in srgb, var(--copper) 82%, #000));
+  border-color: var(--copper-btn-hover, color-mix(in srgb, var(--copper) 82%, #000));
   color: #fff;
 }
 @media (max-width: 800px) {
@@ -170,13 +170,14 @@ section:not(.dark):not(.join-section):not(.event-hero):not(.event-details):not(.
   text-decoration: none;
   padding: 8px 18px;
   border-radius: 2px;
-  border: 1px solid var(--copper);
-  background: var(--copper);
+  border: 1px solid var(--copper-btn, var(--copper));
+  background: var(--copper-btn, var(--copper));
   color: #fff;
   line-height: 1.2;
   white-space: nowrap;
 }
-.nav-cta:hover { background: var(--copper-dk, #965c32); border-color: var(--copper-dk, #965c32); color: #fff; }
+.nav-cta:hover { background: var(--copper-btn-hover, var(--copper-dk, #965c32)); border-color: var(--copper-btn-hover, var(--copper-dk, #965c32)); color: #fff; }
+
 .nav-links a[aria-current="page"],
 .mobile-menu a[aria-current="page"] { color: var(--copper); }
 @media (max-width: 1280px) {
