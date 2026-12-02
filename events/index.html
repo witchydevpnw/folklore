@@ -448,8 +448,9 @@
       .ways-help-grid { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="/night-sky-pages.css" />
 </head>
-<body>
+<body class="rf-page">
 
   <nav>
     <a href="/" class="nav-logo">Folklore Society</a>
@@ -488,7 +489,7 @@
 
   <main>
 
-  <header class="page-header">
+  <header class="page-header" data-night-sky>
     <p class="page-eyebrow">Tri-Cities, Washington</p>
     <h1 class="page-title">Events</h1>
     <p class="page-intro">Book fairs, author nights, and celebrations of the freedom to read. Here's where to find Folklore Society out in the world, often alongside the bookshops and collectives we love.</p>
@@ -662,5 +663,6 @@
       menu.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
     }));
   </script>
+  <script src="/night-sky.js" defer></script>
 </body>
 </html>
