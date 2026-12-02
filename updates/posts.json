@@ -6,7 +6,12 @@
     "title": "We're officially taking over the free library at the Tri-Cities Cancer Center Foundation",
     "href": "/shelf-life/",
     "linkLabel": "Read about Shelf Life",
-    "image": null,
+    "image": {
+      "src": "/images/photos/tccc-free-library.webp",
+      "width": 900,
+      "height": 1200,
+      "alt": "The Little Free Library at the Tri-Cities Cancer Center, stocked with books."
+    },
     "body": [
       "As of December 1, 2026, Folklore is officially taking over curation and maintenance of the free library at the Tri-Cities Cancer Center Foundation. We'll keep that shelf stocked and cared for so anyone who comes through the Center can leave with a book.",
       "This is part of Shelf Life, our program for buying books from local indie bookstores or directly from local authors and placing those copies in free libraries around the Tri-Cities. The free library at the Center is the first one we're curating and maintaining, and we're fundraising for it now.",
