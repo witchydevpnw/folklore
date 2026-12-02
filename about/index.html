@@ -141,6 +141,41 @@
     .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
 
+
+    /* --- Meet the directors --- */
+    .directors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 240px));
+      justify-content: center;
+      gap: 2.5rem 1.75rem;
+    }
+    .director-card { width: 100%; max-width: 240px; }
+    .director-card[hidden] { display: none; }
+    .director-video {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: var(--ink);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .director-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .director-card h2 {
+      font-family: var(--script);
+      font-size: clamp(36px, 3.5vw, 44px);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--ink);
+      margin: 1rem 0 0.35rem;
+      text-align: center;
+    }
+    .director-card p {
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.6;
+      text-align: center;
+    }
+
     /* --- Join (shared) --- */
     .join-section { background: var(--ink); color: var(--cream); border-bottom: none; }
     .join-inner { max-width: 700px; margin: 0 auto; padding: 6rem 2.5rem; text-align: center; }
@@ -264,6 +299,57 @@
           <p class="letter-sig">Candace, Jessica, Katee &amp; Beth</p>
           <p class="letter-title">Board of Directors, Folklore Society</p>
         </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section aria-labelledby="meet-the-directors">
+    <div class="section-inner">
+      <p class="section-label" id="meet-the-directors">Meet the directors</p>
+      <div class="directors-grid fade-up">
+
+        <!-- TODO: Add Candace's YouTube Shorts id and remove the hidden attribute once her intro is public (expected after Fri Dec 4). -->
+        <article class="director-card" hidden>
+          <div class="director-video">
+            <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Candace introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+          </div>
+          <h2>Candace</h2>
+          <p>Director, Folklore Society</p>
+        </article>
+
+        <!-- TODO: Add Jess's YouTube Shorts id and remove the hidden attribute once her intro is public (expected after Thu Dec 3, 10am PT). -->
+        <article class="director-card" hidden>
+          <div class="director-video">
+            <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Jess introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+          </div>
+          <h2>Jess</h2>
+          <p>Director, Folklore Society</p>
+        </article>
+
+        <article class="director-card">
+          <div class="director-video">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/Z1HVt_J7jrk"
+              title="Katee introduces herself, Folklore Society director"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <h2>Katee</h2>
+          <p>Director, Folklore Society</p>
+        </article>
+
+        <!-- TODO: Add Beth's YouTube Shorts id and remove the hidden attribute once a YouTube copy of her intro is posted. She posted the original in the Instagram app, so there is no YouTube link yet. -->
+        <article class="director-card" hidden>
+          <div class="director-video">
+            <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Beth introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+          </div>
+          <h2>Beth</h2>
+          <p>Director, Folklore Society</p>
+        </article>
 
       </div>
     </div>
