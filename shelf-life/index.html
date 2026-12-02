@@ -108,8 +108,6 @@
     .video-short { margin: 0; width: 100%; max-width: 300px; justify-self: end; }
     .video-short-frame { position: relative; width: 100%; aspect-ratio: 9 / 16; background: var(--ink); border-radius: 12px; overflow: hidden; }
     .video-short-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    .video-short-placeholder { display: flex; align-items: center; justify-content: center; padding: 1.5rem; text-align: center; background: linear-gradient(180deg, #3a2d52 0%, var(--ink) 100%); }
-    .video-short-placeholder p { font-size: 14px; line-height: 1.7; color: var(--cream); max-width: 18em; }
     .video-short figcaption { font-size: 13px; color: var(--ink-mute); line-height: 1.6; margin-top: 0.85rem; }
 
     footer { background: var(--cream); border-top: 1px solid var(--rule); padding: 2rem 2.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
@@ -193,18 +191,14 @@
       </div>
 
       <figure class="video-short">
-        <!-- When a YouTube Short of Beth's Dec 1 Shelf Life video is ready,
-             replace the placeholder div with a lazy-loaded youtube-nocookie iframe:
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
-          title="Beth talks about Shelf Life and the free library at Tri-Cities Cancer Center"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-          referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        -->
-        <div class="video-short-frame video-short-placeholder" role="img" aria-label="Placeholder for Beth's Shelf Life video. A YouTube version is needed before the video can be embedded.">
-          <p>Beth's Shelf Life video will play here once we have a YouTube copy to embed.</p>
+        <div class="video-short-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/yVYWeYFikCA"
+            title="Beth talks about Shelf Life and the free library at Tri-Cities Cancer Center"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
         <figcaption>Beth talks about Shelf Life and the free library at Tri-Cities Cancer Center.</figcaption>
       </figure>
