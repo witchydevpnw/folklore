@@ -24,7 +24,9 @@ export default {
     }
     const moved = MOVED_PAGES[url.pathname];
     if (moved) {
-      return Response.redirect('https://' + CANONICAL_HOST + moved, 301);
+      // Keep path moves on the current origin so Workers preview URLs
+      // don't bounce reviewers to production.
+      return Response.redirect(url.origin + moved, 301);
     }
     return env.ASSETS.fetch(request);
   },
