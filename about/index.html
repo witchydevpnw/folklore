@@ -147,11 +147,15 @@
     /* --- Meet the directors --- */
     .directors-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 240px));
+      grid-template-columns: repeat(auto-fit, minmax(180px, 220px));
       justify-content: center;
       gap: 2.5rem 1.75rem;
     }
-    .director-card { width: 100%; max-width: 240px; }
+    .director-card { width: 100%; max-width: 220px; }
+    /* Below the width where all four fit in one row, use a 2x2 grid instead of 3 + 1. */
+    @media (min-width: 520px) and (max-width: 1043px) {
+      .directors-grid { grid-template-columns: repeat(2, minmax(180px, 220px)); }
+    }
     .director-card[hidden] { display: none; }
     .director-video {
       position: relative;
@@ -322,19 +326,17 @@
       <p class="section-label" id="meet-the-directors">Meet the directors</p>
       <div class="directors-grid fade-up">
 
-        <!-- TODO: Add Candace's YouTube Shorts id and remove the hidden attribute once her intro is public (expected after Fri Dec 4). -->
-        <article class="director-card" hidden>
+        <article class="director-card">
           <div class="director-video">
-            <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Candace introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+            <iframe src="https://www.youtube-nocookie.com/embed/YDZwbumOxqI" title="Candace introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </div>
           <h2>Candace</h2>
           <p>Director, Folklore Society</p>
         </article>
 
-        <!-- TODO: Add Jess's YouTube Shorts id and remove the hidden attribute once her intro is public (expected after Thu Dec 3, 10am PT). -->
-        <article class="director-card" hidden>
+        <article class="director-card">
           <div class="director-video">
-            <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Jess introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+            <iframe src="https://www.youtube-nocookie.com/embed/MqipGtyZ4dQ" title="Jess introduces herself, Folklore Society director" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </div>
           <h2>Jess</h2>
           <p>Director, Folklore Society</p>
