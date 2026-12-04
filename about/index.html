@@ -147,11 +147,15 @@
     /* --- Meet the directors --- */
     .directors-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 240px));
+      grid-template-columns: repeat(auto-fit, minmax(180px, 220px));
       justify-content: center;
       gap: 2.5rem 1.75rem;
     }
-    .director-card { width: 100%; max-width: 240px; }
+    .director-card { width: 100%; max-width: 220px; }
+    /* Below the width where all four fit in one row, use a 2x2 grid instead of 3 + 1. */
+    @media (min-width: 520px) and (max-width: 1043px) {
+      .directors-grid { grid-template-columns: repeat(2, minmax(180px, 220px)); }
+    }
     .director-card[hidden] { display: none; }
     .director-video {
       position: relative;
